@@ -1,0 +1,140 @@
+/* Print real em uma moldura de celular. Fundo sólido, sem fotografia de fundo. */
+.instagram-feature {
+  display: grid;
+  grid-template-columns: minmax(310px, .95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 38px;
+  padding: 0 64px 0 28px;
+  min-height: 460px;
+  background: var(--sand);
+  border: 1px solid #e1d9cc;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.instagram-phone-stage {
+  position: relative;
+  height: 460px;
+  width: 100%;
+  min-width: 0;
+}
+
+.instagram-device {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  display: block;
+  width: 278px;
+  padding: 7px;
+  border: 2px solid #77776f;
+  border-radius: 39px;
+  background: #151715;
+  transform: translateX(-50%) rotate(-13deg);
+  transform-origin: center 35%;
+  box-shadow:
+    inset 0 0 0 2px #050605,
+    -5px 1px 0 #a6a399,
+    -8px 2px 0 #64645c,
+    -10px 3px 0 #36382f,
+    17px 24px 32px #302b2429;
+}
+
+.instagram-device::before,
+.instagram-device::after {
+  content: '';
+  position: absolute;
+  left: -10px;
+  width: 3px;
+  border-radius: 2px;
+  background: #3c3f37;
+  border-left: 1px solid #aaa79b;
+}
+
+.instagram-device::before { top: 105px; height: 25px; }
+.instagram-device::after { top: 151px; height: 48px; }
+
+.instagram-device-screen {
+  display: block;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #0b0f12;
+}
+
+.instagram-device img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.instagram-feature-copy { padding-block: 52px; min-width: 0; }
+.instagram-feature-copy h3 {
+  max-width: 420px;
+  margin: 0 0 19px;
+  font: 400 clamp(1.9rem, 3vw, 2.65rem)/1.18 var(--serif);
+  letter-spacing: -.035em;
+}
+
+.instagram-feature-handle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  color: var(--gold);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.instagram-feature-handle span { min-width: 0; }
+.instagram-feature-handle .icon { width: 20px; height: 20px; }
+.instagram-feature-handle:hover { color: var(--ink); }
+.instagram-feature-copy p {
+  max-width: 370px;
+  margin-top: 17px;
+  color: var(--muted);
+  font-size: .9375rem;
+  line-height: 1.8;
+}
+.instagram-feature-copy .button { margin-top: 28px; }
+.gallery-grid:not([hidden]) { margin-bottom: 36px; }
+
+@media (max-width: 980px) {
+  .instagram-feature {
+    grid-template-columns: minmax(250px, .95fr) minmax(0, 1.05fr);
+    gap: 20px;
+    padding: 0 32px 0 14px;
+    min-height: 430px;
+  }
+  .instagram-phone-stage { height: 430px; }
+  .instagram-device { width: 250px; top: 16px; }
+  .instagram-feature-copy h3 { font-size: 2rem; }
+  .instagram-feature-handle { font-size: .9375rem; gap: 8px; }
+}
+
+/* Abaixo de 768px, as colunas deixam pouco espaço para a projeção do celular. */
+@media (max-width: 767px) {
+  .instagram-feature {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    min-height: 0;
+    padding: 32px 24px 0;
+  }
+  .instagram-feature-copy { order: 0; width: 100%; padding: 0; text-align: center; }
+  .instagram-feature-copy h3 { margin-inline: auto; font-size: 1.9rem; max-width: 300px; }
+  .instagram-feature-handle { justify-content: center; font-size: .8125rem; }
+  .instagram-feature-copy p { font-size: .875rem; margin-inline: auto; }
+  .instagram-feature-copy .button { margin-top: 23px; }
+  .instagram-phone-stage { order: 1; flex-shrink: 0; height: 350px; }
+  .instagram-device { width: 232px; top: 17px; }
+}
+
+@media (max-width: 360px) {
+  .instagram-feature { padding-inline: 18px; }
+  .instagram-feature-copy h3 { font-size: 1.7rem; }
+  .instagram-feature-handle { font-size: .75rem; }
+  .instagram-feature-handle .icon { width: 16px; height: 16px; }
+  .instagram-phone-stage { height: 320px; }
+  .instagram-device { width: 214px; }
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#22231f">
+  <meta name="description" content="Conheça a Jack Carvalho Cosméticos e Salão de Beleza, em Candeias, Jaboatão dos Guararapes. Consulte produtos e atendimento pelo WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Jack Carvalho | Cosméticos & Salão de Beleza">
+  <meta property="og:description" content="Beleza, cuidado e confiança. Conheça a Jack Carvalho em Candeias, Jaboatão dos Guararapes.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <title>Jack Carvalho | Cosméticos & Salão de Beleza</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/images/cosmeticos.jpg" as="image">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/instagram.css">
+  <link rel="stylesheet" href="css/carousel.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="topline"><div class="container"><span>Candeias · Jaboatão dos Guararapes, PE</span><a data-instagram target="_blank" rel="noopener noreferrer">Acompanhe no Instagram</a></div></div>
+  
+  <header class="header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Jack Carvalho — início"><span class="brand-mark" aria-hidden="true">JC</span><span class="brand-name">Jack Carvalho<small>COSMÉTICOS & SALÃO DE BELEZA</small></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+      <nav class="navigation" id="navigation" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a><a href="#sobre">Sobre nós</a><a href="#produtos">Produtos</a><a href="#salao" data-salon-link>O salão</a><a href="#contato">Contato</a>
+        <a class="button button-dark header-contact" data-whatsapp target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>Atendimento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy"><p class="eyebrow">COSMÉTICOS & SALÃO DE BELEZA</p><h1 id="hero-title">A beleza de<br>cuidar de <em>você.</em></h1><p class="hero-description">Cuidado para os seus cabelos.<br>Confiança para revelar a sua melhor versão.</p><div class="button-group"><a href="#produtos" class="button button-dark">Conheça nossos produtos</a><a href="#contato" class="button button-outline">Fale conosco</a></div><div class="hero-location"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg><span>Esperamos você em Candeias, PE</span></div></div>
+        <figure class="hero-visual"><img id="hero-image" src="assets/images/cosmeticos.jpg" width="1000" height="1500" alt="Frasco de cosmético em tons naturais." fetchpriority="high"><div class="hero-signature" aria-hidden="true">Jack Carvalho<span>BELEZA EM CADA DETALHE</span></div></figure>
+      </div>
+    </section>
+    <div class="welcome-strip"><div class="container"><span>Beleza com propósito.</span><p>Cosméticos e cuidado no salão, em um só lugar.</p><a href="#sobre" class="text-link">Conheça a Jack Carvalho</a></div></div>
+    <section class="section about" id="sobre" aria-labelledby="about-title">
+      <div class="container about-layout"><figure class="about-visual"><img id="about-image" src="assets/images/cuidados.jpg" width="900" height="693" alt="Embalagem de tratamento capilar." loading="lazy" decoding="async"></figure><div class="about-copy"><p class="eyebrow">SOBRE NÓS</p><h2 id="about-title">Cuidado que vai<br>além dos fios.</h2><p class="intro">Jack Carvalho Cosméticos & Salão de Beleza.</p><p>Em Candeias, Jaboatão dos Guararapes, nosso propósito é unir beleza, cuidado e confiança.</p><div class="mission"><h3>Nossa missão</h3><p id="mission-text"></p></div><a href="#contato" class="text-link">Converse com a nossa equipe</a></div></div>
+    </section>
+    <section class="section products" id="produtos" aria-labelledby="products-title">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow">COSMÉTICOS</p><h2 id="products-title">Seu cuidado, todos os dias.</h2></div><p>Converse com a equipe para conhecer <br>os produtos e consultar a disponibilidade.</p></div><div id="product-filters" class="product-filters" aria-label="Filtrar produtos por categoria" hidden></div><p id="product-count" class="sr-only" role="status" aria-live="polite"></p><div class="product-carousel" id="product-carousel" role="region" aria-roledescription="carrossel" aria-label="Cosméticos Jack Carvalho">
+  <div class="carousel-viewport" tabindex="0" aria-label="Produtos. Use as teclas de direção ou deslize para navegar.">
+    <div id="products-grid" class="products-grid"></div>
+  </div>
+  <div class="carousel-controls" hidden>
+    <div class="carousel-pagination" aria-label="Posições do carrossel"></div>
+    <p class="carousel-status" aria-live="off" aria-atomic="true"></p>
+    <div class="carousel-actions">
+      <button class="carousel-control" id="carousel-previous" type="button" aria-label="Produtos anteriores" aria-controls="products-grid">Anterior</button>
+      <button class="carousel-control" id="carousel-next" type="button" aria-label="Próximos produtos" aria-controls="products-grid">Próximo</button>
+      <button class="carousel-control carousel-pause" id="carousel-pause" type="button" aria-controls="products-grid">Pausar rotação</button>
+    </div>
+  </div>
+</div><div class="catalog-footer"><p>Procurando um produto específico?</p><a class="text-link" data-whatsapp target="_blank" rel="noopener noreferrer">Consulte nossa equipe pelo WhatsApp</a></div></div>
+    </section>
+    <section class="salon" id="salao" aria-labelledby="salon-title" hidden><div class="container salon-layout"><figure class="salon-visual"><img id="salon-image" src="assets/images/ambiente.jpg" width="1600" height="1111" alt="Interior de um salão de beleza, com cadeiras e espelhos." loading="lazy" decoding="async"></figure><div class="salon-copy"><p class="eyebrow">SALÃO DE BELEZA JACK CARVALHO</p><h2 id="salon-title">Um momento<br>para a sua beleza.</h2><p>Conheça nosso salão em Candeias. Fale com a equipe para saber quais serviços estão disponíveis e encontrar um horário para você.</p><div id="services-grid" class="services-grid" hidden></div><div class="salon-hours"><span>SEGUNDA A SÁBADO</span><strong>8h às 18h</strong></div><a class="button button-light" data-whatsapp data-message="Olá! Gostaria de conhecer os serviços do Salão de Beleza Jack Carvalho e consultar valores e horários disponíveis." target="_blank" rel="noopener noreferrer">Consultar serviços e horários</a></div></div></section>
+    <section class="section gallery-section" id="galeria" aria-labelledby="gallery-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">MAIS PERTO DE VOCÊ</p><h2 id="gallery-title">Acompanhe a Jack.</h2></div><a class="text-link instagram-link" data-instagram target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg><span data-instagram-handle>@jackcarvalhocosmeticos</span></a></div><div id="gallery-grid" class="gallery-grid" hidden></div><div class="instagram-feature" id="instagram-panel">
+  <div class="instagram-phone-stage">
+    <a class="instagram-device" data-instagram target="_blank" rel="noopener noreferrer" aria-label="Visitar o perfil da Jack Carvalho Cosméticos no Instagram">
+      <span class="instagram-device-screen">
+        <img id="instagram-screenshot" src="assets/images/instagram-jack-privacidade.jpg" width="702" height="1600" alt="Perfil oficial da Jack Carvalho Cosméticos no Instagram, com os números de seguidores e seguindo desfocados." loading="lazy" decoding="async">
+      </span>
+    </a>
+  </div>
+  <div class="instagram-feature-copy">
+    <h3>Siga a Jack no Instagram.</h3>
+    <a class="instagram-feature-handle" data-instagram target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg><span data-instagram-handle>@jackcarvalhocosmeticos</span></a>
+    <p>Acompanhe produtos, novidades e cuidados com os cabelos no nosso perfil oficial.</p>
+    <a class="button button-dark" data-instagram target="_blank" rel="noopener noreferrer">Visitar Instagram</a>
+  </div>
+</div></div></section>
+    <section class="section contact" id="contato" aria-labelledby="contact-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">FALE COM A GENTE</p><h2 id="contact-title">Vamos conversar?</h2></div><p>Produtos, serviços ou uma visita ao salão. <br>Estamos aqui para atender você.</p></div><div class="contact-layout"><div class="contact-details"><a class="contact-whatsapp" data-whatsapp target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg><span><small>ATENDIMENTO PELO WHATSAPP</small><strong>Fale com a Jack Carvalho</strong><span>Consultar produtos, serviços e horários</span></span></a><div class="contact-row"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg><div><h3>Onde estamos</h3><address id="address"></address><a class="text-link" id="maps-link" target="_blank" rel="noopener noreferrer">Como chegar</a></div></div><div class="contact-row"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg><div><h3>Horário de funcionamento</h3><dl class="hours" id="hours"></dl></div></div><div class="contact-row" id="phone-row" hidden><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg><div><h3>Telefone</h3><a id="phone-link"></a></div></div><div class="contact-row"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg><div><h3>Instagram</h3><a class="text-link" data-instagram data-instagram-handle target="_blank" rel="noopener noreferrer">@jackcarvalhocosmeticos</a></div></div></div><div class="map-panel"><div class="map-placeholder" id="map-placeholder"><svg class="map-pin" aria-hidden="true"><use href="#icon-pin"/></svg><h3>Encontre a Jack Carvalho</h3><p>Candeias · Jaboatão dos Guararapes, PE</p><button class="button button-dark" id="load-map" type="button">Carregar mapa</button><p class="map-note">O mapa é carregado pelo Google Maps.</p></div><iframe id="map" title="Localização da Jack Carvalho em Candeias" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen hidden></iframe></div></div></div></section>
+  </main>
+  
+  <footer class="footer"><div class="container footer-main"><a class="brand brand-footer" href="#inicio" aria-label="Jack Carvalho — voltar ao início"><span class="brand-mark" aria-hidden="true">JC</span><span class="brand-name">Jack Carvalho<small>COSMÉTICOS & SALÃO DE BELEZA</small></span></a><nav aria-label="Navegação do rodapé"><a href="#sobre">Sobre nós</a><a href="#produtos">Produtos</a><a href="#salao" data-salon-link>O salão</a><a href="#contato">Contato</a></nav><div class="footer-social"><a data-instagram target="_blank" rel="noopener noreferrer" aria-label="Instagram da Jack Carvalho"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg></a><a data-whatsapp target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Jack Carvalho"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg></a></div></div><div class="container footer-bottom"><p>© <span id="year">2026</span> <span id="footer-name">Jack Carvalho Cosméticos</span>. Todos os direitos reservados.</p><span>Candeias, Jaboatão dos Guararapes · PE</span></div></footer>
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-caption"><button id="gallery-close" class="dialog-close" aria-label="Fechar fotografia" type="button">×</button><img id="gallery-large-image" alt=""><p id="gallery-caption"></p></dialog>
+  <noscript><div class="noscript">Para exibir o catálogo e os contatos completos, ative o JavaScript. Você também pode falar com a Jack pelo <a href="https://api.whatsapp.com/message/TWUNKCOYRZGXO1">WhatsApp</a> ou pelo <a href="https://www.instagram.com/jackcarvalhocosmeticos/">Instagram oficial</a>.</div></noscript>
+  <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="icon-phone" viewBox="0 0 24 24"><path d="m8 3 3 5-3 2a15 15 0 0 0 6 6l2-3 5 3-1 5C10 22 2 14 3 4Z"/></symbol><symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol><symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.6 8.6 0 0 1-12.8 7.5L3 20.5l1.4-4.6A8.6 8.6 0 1 1 20.5 11.6Z"/><path d="M8.1 7.5c-.9 1.5.5 4.3 2.1 5.8 1.6 1.6 4.2 2.8 5.5 1.6l.5-1.4-2.3-1-1 1c-1.6-.7-2.6-1.7-3.3-3.3l.9-.9-1-2.1Z"/></symbol></defs></svg>
+</body>
+</html>
+
+
+
+
